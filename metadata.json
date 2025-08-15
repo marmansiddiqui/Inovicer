@@ -1,0 +1,5 @@
+{
+  "name": "AI Invoicer",
+  "description": "An intelligent invoicing application that helps you create, manage, and track invoices. It features AI-powered suggestions for item descriptions to streamline your workflow and can handle both standard and electricity billing.",
+  "requestFramePermissions": []
+}
